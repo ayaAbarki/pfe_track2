@@ -15,7 +15,7 @@ Vue d'ensemble : nombre de candidatures par statut (envoyées, en attente de ré
 
 ### Gestion des candidatures
 
-![Liste des candidatures](captures/04-candidatures.jpeg)
+![Liste des candidatures](capture/04-candidatures.jpeg)
 
 Liste des candidatures avec recherche par entreprise ou poste, filtre par statut, et actions Modifier / Supprimer.
 
